@@ -4,7 +4,7 @@ Settings
 
 import os
 
-CUDA = True
+CUDA = False
 ALPHA = None  # Use "None" to use ReLU threshold (i.e., > 0)
 BEAM_SIZE = 10
 MAX_FORMULA_LENGTH = 5
@@ -17,8 +17,8 @@ METRIC = "iou"
 
 EMBEDDING_NEIGHBORHOOD_SIZE = 5
 
-NEURONS = None
-PARALLEL = 4
+NEURONS = NEURONS = [473, 738, 1020, 1023, 533, 782, 392, 765, 280, 821]
+PARALLEL = 2
 
 SHUFFLE = False
 SAVE_EVERY = 4
