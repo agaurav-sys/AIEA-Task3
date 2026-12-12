@@ -1,0 +1,507 @@
+Example 1
+Actual: neutral
+Predicted: contradiction
+Correct: False
+
+Example 2
+Actual: entailment
+Predicted: entailment
+Correct: True
+
+Example 3
+Actual: contradiction
+Predicted: contradiction
+Correct: True
+
+Example 4
+Actual: entailment
+Predicted: entailment
+Correct: True
+
+Example 5
+Actual: neutral
+Predicted: contradiction
+Correct: False
+
+Example 6
+Actual: contradiction
+Predicted: contradiction
+Correct: True
+
+Example 7
+Actual: contradiction
+Predicted: neutral
+Correct: False
+
+Example 8
+Actual: neutral
+Predicted: neutral
+Correct: True
+
+Example 9
+Actual: entailment
+Predicted: entailment
+Correct: True
+
+Example 10
+Actual: entailment
+Predicted: entailment
+Correct: True
+
+Example 11
+Actual: contradiction
+Predicted: contradiction
+Correct: True
+
+Example 12
+Actual: neutral
+Predicted: neutral
+Correct: True
+
+Example 13
+Actual: neutral
+Predicted: neutral
+Correct: True
+
+Example 14
+Actual: entailment
+Predicted: entailment
+Correct: True
+
+Example 15
+Actual: contradiction
+Predicted: contradiction
+Correct: True
+
+Example 16
+Actual: entailment
+Predicted: entailment
+Correct: True
+
+Example 17
+Actual: neutral
+Predicted: entailment
+Correct: False
+
+Example 18
+Actual: contradiction
+Predicted: contradiction
+Correct: True
+
+Example 19
+Actual: entailment
+Predicted: entailment
+Correct: True
+
+Example 20
+Actual: contradiction
+Predicted: contradiction
+Correct: True
+
+Example 21
+Actual: contradiction
+Predicted: contradiction
+Correct: True
+
+Example 22
+Actual: entailment
+Predicted: entailment
+Correct: True
+
+Example 23
+Actual: neutral
+Predicted: entailment
+Correct: False
+
+Example 24
+Actual: contradiction
+Predicted: contradiction
+Correct: True
+
+Example 25
+Actual: neutral
+Predicted: contradiction
+Correct: False
+
+Example 26
+Actual: entailment
+Predicted: entailment
+Correct: True
+
+Example 27
+Actual: contradiction
+Predicted: contradiction
+Correct: True
+
+Example 28
+Actual: contradiction
+Predicted: contradiction
+Correct: True
+
+Example 29
+Actual: contradiction
+Predicted: contradiction
+Correct: True
+
+Example 30
+Actual: contradiction
+Predicted: contradiction
+Correct: True
+
+Example 31
+Actual: entailment
+Predicted: entailment
+Correct: True
+
+Example 32
+Actual: contradiction
+Predicted: contradiction
+Correct: True
+
+Example 33
+Actual: neutral
+Predicted: neutral
+Correct: True
+
+Example 34
+Actual: entailment
+Predicted: entailment
+Correct: True
+
+Example 35
+Actual: contradiction
+Predicted: contradiction
+Correct: True
+
+Example 36
+Actual: neutral
+Predicted: neutral
+Correct: True
+
+Example 37
+Actual: entailment
+Predicted: entailment
+Correct: True
+
+Example 38
+Actual: contradiction
+Predicted: neutral
+Correct: False
+
+Example 39
+Actual: neutral
+Predicted: neutral
+Correct: True
+
+Example 40
+Actual: contradiction
+Predicted: entailment
+Correct: False
+
+Example 41
+Actual: neutral
+Predicted: neutral
+Correct: True
+
+Example 42
+Actual: neutral
+Predicted: entailment
+Correct: False
+
+Example 43
+Actual: contradiction
+Predicted: contradiction
+Correct: True
+
+Example 44
+Actual: entailment
+Predicted: entailment
+Correct: True
+
+Example 45
+Actual: neutral
+Predicted: neutral
+Correct: True
+
+Example 46
+Actual: contradiction
+Predicted: contradiction
+Correct: True
+
+Example 47
+Actual: entailment
+Predicted: entailment
+Correct: True
+
+Example 48
+Actual: neutral
+Predicted: contradiction
+Correct: False
+
+Example 49
+Actual: neutral
+Predicted: neutral
+Correct: True
+
+Example 50
+Actual: contradiction
+Predicted: contradiction
+Correct: True
+
+Example 51
+Actual: entailment
+Predicted: entailment
+Correct: True
+
+Example 52
+Actual: neutral
+Predicted: neutral
+Correct: True
+
+Example 53
+Actual: contradiction
+Predicted: neutral
+Correct: False
+
+Example 54
+Actual: entailment
+Predicted: entailment
+Correct: True
+
+Example 55
+Actual: neutral
+Predicted: neutral
+Correct: True
+
+Example 56
+Actual: entailment
+Predicted: entailment
+Correct: True
+
+Example 57
+Actual: contradiction
+Predicted: neutral
+Correct: False
+
+Example 58
+Actual: entailment
+Predicted: entailment
+Correct: True
+
+Example 59
+Actual: contradiction
+Predicted: contradiction
+Correct: True
+
+Example 60
+Actual: neutral
+Predicted: neutral
+Correct: True
+
+Example 61
+Actual: contradiction
+Predicted: contradiction
+Correct: True
+
+Example 62
+Actual: neutral
+Predicted: contradiction
+Correct: False
+
+Example 63
+Actual: entailment
+Predicted: entailment
+Correct: True
+
+Example 64
+Actual: contradiction
+Predicted: neutral
+Correct: False
+
+Example 65
+Actual: neutral
+Predicted: neutral
+Correct: True
+
+Example 66
+Actual: entailment
+Predicted: entailment
+Correct: True
+
+Example 67
+Actual: contradiction
+Predicted: contradiction
+Correct: True
+
+Example 68
+Actual: neutral
+Predicted: neutral
+Correct: True
+
+Example 69
+Actual: contradiction
+Predicted: contradiction
+Correct: True
+
+Example 70
+Actual: entailment
+Predicted: entailment
+Correct: True
+
+Example 71
+Actual: neutral
+Predicted: contradiction
+Correct: False
+
+Example 72
+Actual: contradiction
+Predicted: contradiction
+Correct: True
+
+Example 73
+Actual: entailment
+Predicted: neutral
+Correct: False
+
+Example 74
+Actual: neutral
+Predicted: neutral
+Correct: True
+
+Example 75
+Actual: contradiction
+Predicted: contradiction
+Correct: True
+
+Example 76
+Actual: entailment
+Predicted: entailment
+Correct: True
+
+Example 77
+Actual: neutral
+Predicted: neutral
+Correct: True
+
+Example 78
+Actual: neutral
+Predicted: neutral
+Correct: True
+
+Example 79
+Actual: contradiction
+Predicted: contradiction
+Correct: True
+
+Example 80
+Actual: entailment
+Predicted: entailment
+Correct: True
+
+Example 81
+Actual: neutral
+Predicted: contradiction
+Correct: False
+
+Example 82
+Actual: entailment
+Predicted: contradiction
+Correct: False
+
+Example 83
+Actual: contradiction
+Predicted: contradiction
+Correct: True
+
+Example 84
+Actual: contradiction
+Predicted: contradiction
+Correct: True
+
+Example 85
+Actual: entailment
+Predicted: entailment
+Correct: True
+
+Example 86
+Actual: neutral
+Predicted: neutral
+Correct: True
+
+Example 87
+Actual: entailment
+Predicted: entailment
+Correct: True
+
+Example 88
+Actual: entailment
+Predicted: entailment
+Correct: True
+
+Example 89
+Actual: contradiction
+Predicted: contradiction
+Correct: True
+
+Example 90
+Actual: neutral
+Predicted: neutral
+Correct: True
+
+Example 91
+Actual: contradiction
+Predicted: contradiction
+Correct: True
+
+Example 92
+Actual: entailment
+Predicted: entailment
+Correct: True
+
+Example 93
+Actual: neutral
+Predicted: neutral
+Correct: True
+
+Example 94
+Actual: contradiction
+Predicted: contradiction
+Correct: True
+
+Example 95
+Actual: entailment
+Predicted: entailment
+Correct: True
+
+Example 96
+Actual: entailment
+Predicted: entailment
+Correct: True
+
+Example 97
+Actual: contradiction
+Predicted: contradiction
+Correct: True
+
+Example 98
+Actual: entailment
+Predicted: entailment
+Correct: True
+
+Example 99
+Actual: neutral
+Predicted: neutral
+Correct: True
+
+Example 100
+Actual: contradiction
+Predicted: contradiction
+Correct: True
+
+Phi-3 Mini NLI Evaluation
+Total: 100
+Correct: 82
+Invalid responses: 0
+Accuracy: 82.00%
+Time taken: 25.90 seconds
+Estimated full run: 0.71 hours

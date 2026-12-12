@@ -1,0 +1,6 @@
+Bowman/LSTM NLI Evaluation
+Total examples evaluated: 9842
+Correct predictions: 7753
+Incorrect predictions: 2089
+Skipped examples: 158
+Accuracy: 78.77%

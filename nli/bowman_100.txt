@@ -1,0 +1,4 @@
+Bowman/LSTM Evaluation
+Total: 100
+Correct: 86
+Accuracy: 86.0 %
